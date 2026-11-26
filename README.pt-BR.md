@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="d22f334e09ef49c292cccb0614f2240f.jpg" width="100%">
+</p>
+
 # SpongeBob: The Movie Rehydrated
 
 <p align="center">
