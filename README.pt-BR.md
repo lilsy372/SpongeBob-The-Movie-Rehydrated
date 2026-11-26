@@ -1,64 +1,84 @@
 # SpongeBob: The Movie Rehydrated
 
-Versão local, exclusivamente documental, preparada para avaliação antes da
-criação do repositório planejado `tssm-definitive`.
+<p align="center">
+  <strong>Um projeto independente da comunidade dedicado a trazer The SpongeBob SquarePants Movie para o PC.</strong>
+  <br><br>
+  <a href="README.md">English</a> | <a href="README.pt-BR.md">Português (Brasil)</a>
+</p>
 
-## 1. Sobre o projeto
+---
 
-SpongeBob: The Movie Rehydrated (SBMR) é um projeto comunitário voltado à
-continuidade de uma iniciativa de versão para PC de *The SpongeBob SquarePants
-Movie*. Sua linhagem de desenvolvimento inclui o TSSM Dehydrated 0.9.5. Esta
-versão descreve o projeto; não contém nem publica seu código-fonte.
+## 📖 Sobre o Projeto
 
-## 2. Escopo deste instantâneo
+**SpongeBob: The Movie Rehydrated (SBMR)** é um projeto independente da comunidade, focado em dar continuidade ao desenvolvimento de uma versão para PC de *The SpongeBob SquarePants Movie*.
 
-Esta árvore contém exatamente quatro documentos Markdown: os READMEs em inglês
-e português brasileiro, os avisos de terceiros e um guia de contribuição. Não
-contém código-fonte, sistema de compilação, executáveis, dados do jogo, recursos
-extraídos, fontes tipográficas, arte ou software de terceiros. Não é uma versão
-funcional nem compilável.
+Baseado no trabalho do [TSSM Dehydrated](https://github.com/aidp2/tssm-ports), o objetivo é dar continuidade a esse esforço e melhorar a experiência dos jogadores em computadores modernos com Windows.
 
-## 3. Linhagem e créditos
+Sou um desenvolvedor iniciante e independente, trabalhando neste projeto por paixão pelo jogo original. Utilizo o **GitHub Copilot** como ferramenta de auxílio na programação, depuração de erros e aprendizado durante o desenvolvimento.
 
-O projeto se baseia no trabalho de **aidp2**, autor do
-[TSSM Dehydrated](https://github.com/aidp2/tssm-ports), incluindo a
-[versão 0.9.5](https://github.com/aidp2/tssm-ports/releases/tag/dehydrated-0.9.5).
-Outros colaboradores creditados pelo projeto-base estão listados em
-[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). O trabalho deles não é
-atribuído ao SBMR.
+## 🚀 Downloads
 
-## 4. Direitos e situação da licença
+Procurando pela versão mais recente?
 
-Nenhuma licença foi escolhida para o SBMR. Nenhum arquivo de licença foi
-incluído, e esta publicação exclusivamente documental não deve ser apresentada
-como uma versão de software de código aberto. A disponibilidade pública não
-concede permissão para reutilizar, modificar ou redistribuir seu conteúdo.
+**[Acessar a página de Releases](https://github.com/lilsy372/tssm-definitive/releases)**
 
-O SBMR não reivindica a propriedade de SpongeBob, do jogo, de seus personagens,
-marcas ou de outra propriedade intelectual de terceiros. O projeto é
-independente e não é endossado nem afiliado aos respectivos detentores dos
-direitos. Esta publicação não contém material do jogo. Qualquer publicação
-futura de código ou binários exige análise separada dos direitos relativos a
-código derivado do jogo, marcas, arte e componentes de terceiros.
+Todas as versões disponíveis e seus arquivos para download podem ser encontrados na página de Releases.
 
-## 5. Contribuições
+## 🛠️ Estado do Projeto
 
-Esta versão contém somente documentação. Leia
-[CONTRIBUTING.md](CONTRIBUTING.md) antes de sugerir uma correção documental.
-Não adicione código, textos do jogo, material extraído, arte, fontes ou dados
-privados.
+O projeto continua em desenvolvimento.
 
-## 6. Situação e futuras atualizações
+| Área | Estado |
+|---|---|
+| Desenvolvimento | Em andamento |
+| Compatibilidade | Em avaliação |
+| Correções de erros | Em andamento |
+| Melhorias futuras | Planejadas |
 
-Esta é uma versão local candidata à revisão. A conta de publicação ainda não
-foi escolhida, e este instantâneo ainda não tem repositório público nem
-lançamento. Depois que o responsável escolher uma conta e criar um
-repositório, será possível acompanhar futuras atualizações por lá. Até então,
-esta versão não tem rastreador público de issues nem feed de lançamentos. A
-publicação do código-fonte exige análise de direitos separada e uma decisão
-explícita sobre a licença.
+Algumas funcionalidades podem estar incompletas, e problemas ou incompatibilidades podem ocorrer dependendo do computador utilizado.
 
-## 7. Idioma
+## 🎮 Como Começar
 
-O README em inglês é o documento principal. A versão correspondente em
-português brasileiro é este arquivo.
+Antes de utilizar o projeto:
+
+1. Confira os requisitos e as instruções incluídas na versão disponibilizada.
+2. Certifique-se de possuir uma cópia legítima do jogo original, caso seja necessária.
+3. Siga as instruções de instalação fornecidas junto ao download.
+
+**Observação:** o jogo original não está incluído nem é distribuído por este projeto.
+
+## 🙌 Créditos
+
+Este projeto dá continuidade a trabalhos anteriores da comunidade. Agradecimentos especiais a:
+
+- **aidp2** — Criador do [TSSM Dehydrated](https://github.com/aidp2/tssm-ports).
+- **Colaboradores originais** — Por seu trabalho e suas contribuições ao histórico de desenvolvimento do projeto.
+
+Para consultar outros agradecimentos e informações sobre licenças de terceiros, acesse [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## 🤝 Como Contribuir
+
+Quer ajudar a melhorar o projeto?
+
+Sugestões, opiniões, relatos de erros e melhorias na documentação são bem-vindos.
+
+Antes de enviar uma contribuição, leia o arquivo [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## ⚖️ Avisos Legais e Licenciamento
+
+SpongeBob: The Movie Rehydrated é um projeto independente e não oficial, criado por fãs.
+
+- Não possui vínculo, aprovação ou patrocínio da Nickelodeon, Paramount, THQ Nordic ou de outros detentores dos direitos.
+- Todas as marcas, personagens e propriedades intelectuais pertencem aos seus respectivos proprietários.
+- O projeto não reivindica a propriedade do jogo original ou de sua propriedade intelectual.
+- Nenhum arquivo original do jogo é intencionalmente distribuído como parte deste projeto.
+
+O licenciamento dos componentes do projeto pode variar. Consulte [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) para obter informações disponíveis sobre licenças de terceiros.
+
+---
+
+<p align="center">
+  <strong>Obrigado por visitar SpongeBob: The Movie Rehydrated!</strong>
+  <br>
+  Toda sugestão e contribuição ajuda o projeto a crescer.
+</p>
