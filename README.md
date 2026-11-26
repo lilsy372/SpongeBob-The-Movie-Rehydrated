@@ -1,61 +1,84 @@
 # SpongeBob: The Movie Rehydrated
 
-Local documentation-only candidate for the planned `tssm-definitive` repository.
+<p align="center">
+  <strong>An independent community project focused on bringing The SpongeBob SquarePants Movie to PC.</strong>
+  <br><br>
+  <a href="README.md">English</a> | <a href="README.pt-BR.md">Português (Brasil)</a>
+</p>
 
-## 1. About
+---
 
-SpongeBob: The Movie Rehydrated (SBMR) is a community project focused on
-continuing a PC-port effort for *The SpongeBob SquarePants Movie*. Its
-development lineage includes TSSM Dehydrated 0.9.5. This snapshot describes the
-project; it does not contain or release its source code.
+## 📖 About
 
-## 2. Scope of this snapshot
+**SpongeBob: The Movie Rehydrated (SBMR)** is an independent community project focused on continuing the PC port development of *The SpongeBob SquarePants Movie*.
 
-This tree contains exactly four Markdown documents: the English and Brazilian
-Portuguese READMEs, third-party notices, and a contribution guide. It contains
-no source code, build system, executables, game data, extracted assets, fonts,
-artwork, or third-party software. It is not a functional or buildable release.
+Building upon the work of [TSSM Dehydrated](https://github.com/aidp2/tssm-ports), this project aims to continue that effort and improve the experience for players using modern Windows computers.
 
-## 3. Project lineage and credits
+I'm an independent beginner developer working on this project out of passion for the original game. I use **GitHub Copilot** as a programming assistant to help with coding, debugging, and learning throughout development.
 
-The project builds on work by **aidp2**, author of
-[TSSM Dehydrated](https://github.com/aidp2/tssm-ports), including its
-[0.9.5 release](https://github.com/aidp2/tssm-ports/releases/tag/dehydrated-0.9.5).
-Additional contributors credited by the upstream baseline are listed in
-[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Their work is not attributed
-to SBMR.
+## 🚀 Downloads
 
-## 4. Rights and license status
+Looking for the latest version?
 
-No license has been selected for SBMR. No license file is included, and this
-documentation-only snapshot must not be presented as an open-source software
-release. Public availability does not grant permission to reuse, modify, or
-redistribute its contents.
+**[Go to Releases](https://github.com/lilsy372/tssm-definitive/releases)**
 
-SBMR does not claim ownership of SpongeBob, the game, its characters, marks, or
-other third-party intellectual property. The project is unofficial and is not
-endorsed by or affiliated with the relevant rights holders. This snapshot
-contains no game material. Any future source or binary release requires
-separate review of rights to game-derived code, marks, artwork, and third-party
-components.
+All available versions and download files can be found on the Releases page.
 
-## 5. Contributing
+## 🛠️ Project Status
 
-This snapshot is documentation-only. Read
-[CONTRIBUTING.md](CONTRIBUTING.md) before suggesting a documentation
-correction. Do not add code, game text, extracted material, artwork, fonts, or
-private data.
+The project is under development.
 
-## 6. Status and future updates
+| Area | Status |
+|---|---|
+| Development | Ongoing |
+| Compatibility | Still being evaluated |
+| Bug fixes | Ongoing |
+| Future improvements | Planned |
 
-This is a local candidate for review. The publishing account has not been
-chosen, and no public repository or release exists for this snapshot. Once the
-owner selects an account and creates a repository, future public updates can
-be followed there. Until then, this snapshot has no public issue tracker or
-release feed. A source release requires separate rights review and an explicit
-license decision.
+Some features may be incomplete, and bugs or compatibility issues may occur depending on your system.
 
-## 7. Language
+## 🎮 Getting Started
 
-The English README is the primary document. Its Brazilian Portuguese
-counterpart is [README.pt-BR.md](README.pt-BR.md).
+Before using the project:
+
+1. Check the requirements and instructions included with the release.
+2. Make sure you have a legitimate copy of the original game, if required.
+3. Follow the installation instructions provided with the download.
+
+**Note:** The original game is not included or distributed with this project.
+
+## 🙌 Credits
+
+This project builds upon previous community work. Special thanks to:
+
+- **aidp2** — Creator of [TSSM Dehydrated](https://github.com/aidp2/tssm-ports).
+- **Original contributors** — For their work and contributions to the project's development history.
+
+For additional acknowledgements and third-party license information, see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## 🤝 Contributing
+
+Want to help improve the project?
+
+Suggestions, feedback, bug reports, and documentation improvements are welcome.
+
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting contributions.
+
+## ⚖️ Disclaimer & Licensing
+
+SpongeBob: The Movie Rehydrated is an unofficial and independent fan project.
+
+- Not affiliated with, endorsed by, or sponsored by Nickelodeon, Paramount, THQ Nordic, or other rights holders.
+- All trademarks, characters, and intellectual property belong to their respective owners.
+- The project does not claim ownership of the original game or its intellectual property.
+- No original game files are intentionally distributed as part of this project.
+
+The licensing status of project components may vary. Refer to [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for available third-party license information.
+
+---
+
+<p align="center">
+  <strong>Thanks for visiting SpongeBob: The Movie Rehydrated!</strong>
+  <br>
+  Every suggestion and contribution helps the project grow.
+</p>
